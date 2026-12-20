@@ -1,6 +1,7 @@
 # [Interactive-Alpha](https://interactive-alpha.com/)
 
-Interactive Alpha offers US and Korea stocks screening and financial statement visualization service.
+Interactive Alpha offers US and Korean stock screening and financial statement visualization services.
+This website was created before the AI era. :)
 
 ## Architecture
 
